@@ -1,0 +1,78 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Bitcount+Prop+Single:wght@100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap'); */
+body{
+   display:flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   flex-direction: column;
+   background: #7F8CAA;
+}
+.container{
+   background: #B8CFCE;
+   padding:2rem;
+   border-radius: 1.5rem;
+   border: 2px,solid;
+}
+
+.timer_container{
+    display:flex;  
+    padding:1rem;
+    overflow: hidden;
+    gap:1.5rem;
+}
+h2 {
+   font-family: "Bitcount Grid Single";
+   font-weight: 400;
+   color:black; 
+}
+h3 {
+   font-family: "Bitcount Grid Single";
+   font-weight: 500;
+   color:black
+}
+#userDateTime{
+   border-radius: 4px;
+}
+.timer{
+   display:flex;
+   justify-content: space-evenly;
+   padding:1.5rem;
+
+}
+button{
+   border-radius: 4px;
+}
+.progress{
+   width:100%;
+   height:6px;
+   background: white;
+   border-radius: 5px;
+   overflow: hidden;
+   margin-bottom: 1.5rem;
+}
+#progress-bar{
+   background: rgb(146, 227, 25);
+   width: 0%;
+   height: 100%;
+   transition: width 0.5s ease-in-out;
+   border-radius: 5px;
+}
+span{
+    text-align: center;
+    font-size: 1rem;
+}
+#timer{
+    display:flex;
+    justify-content: space-around;
+}
+#timer div{
+    text-align: center;
+    padding: 20px;
+    background: #dad7d7;
+    border-radius: 5px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    border:1px,solid,black;
+
+}

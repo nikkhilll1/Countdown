@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Custom Countdown Timer</title>
+    <link rel="stylesheet" href="count.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Bitcount+Prop+Single:wght@100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+     <div class="container">
+        <h2> Set Countdown Date and Time:</h2>
+            <div class="timer_container">
+                <input type="datetime-local" id="userDateTime">
+                <button onclick="startCountdown()">Start Countdown</button>
+            </div>
+            <div id="timer">
+                 <div><span id="days">00</span> days </div>
+                 <div> <span id="hours">00</span> hrs</div>
+                 <div> <span id="minutes">00</span> mins  </div>
+                 <div> <span id="seconds">00</span> secs</div>
+            </div>
+            <h3>Progress :</h3>
+            <div class="progress">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+ <script src="count.js"></script>
+</body>
+</html>
